@@ -1,0 +1,28 @@
+[gd_scene format=2]
+
+[node name="RecipeForm" type="VBoxContainer"]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="NameEdit" type="LineEdit" parent="."]
+offset_right = 58.0
+offset_bottom = 24.0
+
+[node name="IngredientsEdit" type="TextEdit" parent="."]
+offset_top = 28.0
+offset_right = 58.0
+offset_bottom = 118.0
+custom_minimum_size = Vector2( 0, 90 )
+text = "
+"
+
+[node name="StepsEdit" type="TextEdit" parent="."]
+offset_top = 122.0
+offset_right = 58.0
+offset_bottom = 192.0
+custom_minimum_size = Vector2( 0, 70 )
+
+[node name="SaveButton" type="Button" parent="."]
+offset_top = 196.0
+offset_right = 58.0
+offset_bottom = 216.0

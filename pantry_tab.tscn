@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://ddrd5uiertdfj"]
+
+[ext_resource type="Script" uid="uid://sr24l1qylhvx" path="res://pantry_tab.gd" id="1_vlxj1"]
+
+[node name="PantryTab" type="VBoxContainer" unique_id=2111997683]
+offset_right = 1151.0
+offset_bottom = 649.0
+script = ExtResource("1_vlxj1")
+
+[node name="Fields" type="HBoxContainer" parent="." unique_id=2086227809]
+layout_mode = 2
+
+[node name="NameEdit" type="LineEdit" parent="Fields" unique_id=123439141]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="QtyBox" type="SpinBox" parent="Fields" unique_id=633993560]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Buttons" type="HBoxContainer" parent="." unique_id=1063365134]
+custom_minimum_size = Vector2(0, 75)
+layout_mode = 2
+
+[node name="SaveButton" type="Button" parent="Buttons" unique_id=1738885518]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(75, 0)
+layout_mode = 2
+
+[node name="RemoveButton" type="Button" parent="Buttons" unique_id=669887623]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(75, 0)
+layout_mode = 2
+
+[node name="PantryList" type="ItemList" parent="." unique_id=800389825]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3

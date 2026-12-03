@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://cwvpp25ab4w8r"]
+
+[node name="RecipeDetail" type="VBoxContainer" unique_id=517886565]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Scroll" type="ScrollContainer" parent="." unique_id=1139328115]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Text" type="RichTextLabel" parent="Scroll" unique_id=1643294741]
+layout_mode = 2
+size_flags_horizontal = 3
+bbcode_enabled = true
+
+[node name="Buttons" type="HBoxContainer" parent="." unique_id=873651391]
+layout_mode = 2
+
+[node name="CookButton" type="Button" parent="Buttons" unique_id=751327722]
+layout_mode = 2
+text = "Cook"
+
+[node name="DeleteButton" type="Button" parent="Buttons" unique_id=1142581513]
+layout_mode = 2
+text = "Delete"

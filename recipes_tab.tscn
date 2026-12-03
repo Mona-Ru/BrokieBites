@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dq2f75k3p1ey4"]
+
+[ext_resource type="Script" uid="uid://6ptfy70265m7" path="res://recipes_tab.gd" id="1"]
+[ext_resource type="Script" uid="uid://co4l6xg7cbyqi" path="res://Split.gd" id="2"]
+
+[node name="RecipesTab" type="VBoxContainer" unique_id=946441733]
+offset_right = 1156.0
+offset_bottom = 642.0
+script = ExtResource("1")
+
+[node name="Split" type="VSplitContainer" parent="." unique_id=245250104]
+layout_mode = 2
+script = ExtResource("2")
+
+[node name="RecipeList" type="ItemList" parent="Split" unique_id=1533966558]
+layout_mode = 2
