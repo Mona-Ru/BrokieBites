@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dq2f75k3p1ey4"]
 
-[ext_resource type="Script" uid="uid://6ptfy70265m7" path="res://recipes_tab.gd" id="1"]
-[ext_resource type="Script" uid="uid://co4l6xg7cbyqi" path="res://Split.gd" id="2"]
+[ext_resource type="Script" uid="uid://6ptfy70265m7" path="res://scripts/recipes_tab.gd" id="1"]
+[ext_resource type="Script" uid="uid://co4l6xg7cbyqi" path="res://scripts/Split.gd" id="2"]
 
 [node name="RecipesTab" type="VBoxContainer" unique_id=946441733]
 offset_right = 1156.0

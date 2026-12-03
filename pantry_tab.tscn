@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://ddrd5uiertdfj"]
 
-[ext_resource type="Script" uid="uid://sr24l1qylhvx" path="res://pantry_tab.gd" id="1_vlxj1"]
+[ext_resource type="Script" uid="uid://sr24l1qylhvx" path="res://scripts/pantry_tab.gd" id="1_vlxj1"]
 
 [node name="PantryTab" type="VBoxContainer" unique_id=2111997683]
 offset_right = 1151.0

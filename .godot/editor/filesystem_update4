@@ -2,3 +2,5 @@ res://default_env.tres
 res://url_importer.tscn
 res://recipes_tab.tscn
 res://recipe_detail.tscn
+res://pantry_tab.tscn
+res://main.tscn
