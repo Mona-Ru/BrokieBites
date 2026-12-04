@@ -4,3 +4,13 @@ res://recipes_tab.tscn
 res://recipe_detail.tscn
 res://pantry_tab.tscn
 res://main.tscn
+res://url_importer.gd
+res://scripts/recipe_parser.gd
+res://kitchen_data.gd
+res://recipe_form.gd
+res://recipe_detail.gd
+res://scripts/recipes_tab.gd
+res://recipe_form.tscn
+res://scripts/pantry_tab.gd
+res://autoload/kitchen_data.gd
+res://scripts/Split.gd

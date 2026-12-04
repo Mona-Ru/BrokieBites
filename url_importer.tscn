@@ -1,17 +1,23 @@
 [gd_scene format=3 uid="uid://b8mjpiyg8gr10"]
 
+[ext_resource type="Script" uid="uid://dwqhiab3myeaf" path="res://url_importer.gd" id="1_8v7f0"]
+
 [node name="UrlImporter" type="HBoxContainer" unique_id=1812585460]
 offset_right = 1153.0
 offset_bottom = 78.0
+script = ExtResource("1_8v7f0")
 
 [node name="UrlEdit" type="LineEdit" parent="." unique_id=486517821]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 placeholder_text = "Place url in here"
 
 [node name="ImportButton" type="Button" parent="." unique_id=274959534]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(75, 0)
 layout_mode = 2
 text = "Import Recipe"
 
 [node name="HTTPRequest" type="HTTPRequest" parent="." unique_id=543761616]
+unique_name_in_owner = true

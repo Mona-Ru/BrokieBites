@@ -1,26 +1,34 @@
 [gd_scene format=3 uid="uid://cwvpp25ab4w8r"]
 
+[ext_resource type="Script" uid="uid://0n8jnhw0jjdy" path="res://recipe_detail.gd" id="1_4yk22"]
+
 [node name="RecipeDetail" type="VBoxContainer" unique_id=517886565]
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="Scroll" type="ScrollContainer" parent="." unique_id=1139328115]
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-
-[node name="Text" type="RichTextLabel" parent="Scroll" unique_id=1643294741]
-layout_mode = 2
-size_flags_horizontal = 3
-bbcode_enabled = true
+offset_right = 1154.0
+offset_bottom = 648.0
+script = ExtResource("1_4yk22")
 
 [node name="Buttons" type="HBoxContainer" parent="." unique_id=873651391]
 layout_mode = 2
 
 [node name="CookButton" type="Button" parent="Buttons" unique_id=751327722]
+unique_name_in_owner = true
 layout_mode = 2
 text = "Cook"
 
 [node name="DeleteButton" type="Button" parent="Buttons" unique_id=1142581513]
+unique_name_in_owner = true
 layout_mode = 2
 text = "Delete"
+
+[node name="Scroll" type="ScrollContainer" parent="." unique_id=1139328115]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Text" type="RichTextLabel" parent="Scroll" unique_id=1643294741]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+size_flags_horizontal = 3
+bbcode_enabled = true
