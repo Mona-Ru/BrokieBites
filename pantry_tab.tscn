@@ -2,6 +2,9 @@
 
 [ext_resource type="Script" uid="uid://sr24l1qylhvx" path="res://scripts/pantry_tab.gd" id="1_vlxj1"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n4y2n"]
+bg_color = Color(0.9647059, 0.93333334, 0.84705883, 1)
+
 [node name="PantryTab" type="VBoxContainer" unique_id=2111997683]
 offset_right = 1151.0
 offset_bottom = 649.0
@@ -27,13 +30,21 @@ layout_mode = 2
 unique_name_in_owner = true
 custom_minimum_size = Vector2(75, 0)
 layout_mode = 2
+text = "Save"
 
 [node name="RemoveButton" type="Button" parent="Buttons" unique_id=669887623]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(75, 0)
 layout_mode = 2
+text = "Remove"
 
 [node name="PantryList" type="ItemList" parent="." unique_id=800389825]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.18039216, 0.11764706, 0.078431375, 1)
+theme_override_colors/font_hovered_color = Color(0.8627451, 0.827451, 0.4627451, 1)
+theme_override_colors/font_hovered_selected_color = Color(0.22745098, 0.2901961, 0.003921569, 1)
+theme_override_colors/font_selected_color = Color(0.22745098, 0.2901961, 0.003921569, 1)
+theme_override_colors/scroll_hint_color = Color(0.89411765, 0.6117647, 0.42352942, 1)
+theme_override_styles/panel = SubResource("StyleBoxFlat_n4y2n")
