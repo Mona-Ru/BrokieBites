@@ -25,7 +25,7 @@ func show_recipe(r: Dictionary) -> void:
 	if miss.is_empty():
 		t += "[color=green]You can make this![/color]"
 	else:
-		t += "[color=orange]Missing:[/color]\n" + _esc("\n".join(miss))
+		t += "[color=8B112C]Missing:[/color]\n" + _esc("\n".join(miss))
 	text.text = t
 
 

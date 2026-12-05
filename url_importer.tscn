@@ -17,7 +17,7 @@ placeholder_text = "Place url in here"
 unique_name_in_owner = true
 custom_minimum_size = Vector2(75, 0)
 layout_mode = 2
-text = "Import Recipe"
+text = "Import"
 
 [node name="HTTPRequest" type="HTTPRequest" parent="." unique_id=543761616]
 unique_name_in_owner = true

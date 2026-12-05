@@ -2,3 +2,12 @@ res://default_env.tres
 res://main.tscn
 res://pantry_tab.tscn
 res://scripts/Tabs.gd
+res://scripts/recipes_tab.gd
+res://recipes_tab.tscn
+res://recipe_detail.tscn
+res://recipe_detail.gd
+res://scripts/kitchen_theme.gd
+res://main.gd
+res://scripts/pantry_tab.gd
+res://recipe_form.tscn
+res://url_importer.tscn

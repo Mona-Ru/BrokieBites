@@ -10,18 +10,23 @@ script = ExtResource("1_gjcky")
 [node name="NameEdit" type="LineEdit" parent="." unique_id=1767340111]
 unique_name_in_owner = true
 layout_mode = 2
+placeholder_text = "Edit Name"
 
 [node name="IngredientsEdit" type="TextEdit" parent="." unique_id=1022153718]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 90)
+custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
+size_flags_vertical = 3
 text = "
 "
+placeholder_text = "Edit Ingredients"
 
 [node name="StepsEdit" type="TextEdit" parent="." unique_id=652773776]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 70)
+custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
+size_flags_vertical = 3
+placeholder_text = "Edit Steps"
 
 [node name="SaveButton" type="Button" parent="." unique_id=1398818545]
 unique_name_in_owner = true

@@ -1,4 +1,4 @@
-extends VBoxContainer
+extends MarginContainer
 # Root of recipes_tab.tscn.
 # Unique-name nodes: %UrlImporter, %RecipeList (ItemList), %RecipeDetail, %RecipeForm
 
@@ -8,6 +8,7 @@ extends VBoxContainer
 @onready var form: Node = %RecipeForm
 
 var selected := -1
+
 
 
 func _ready() -> void:
@@ -30,6 +31,9 @@ func _refresh() -> void:
 		detail.show_recipe(KitchenData.recipes[selected])
 	else:
 		selected = -1
+	
+	if selected < 0:
+		detail.show_message("Select a recipe to see its ingredients and steps.")
 
 
 func _on_select(i: int) -> void:

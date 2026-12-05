@@ -1,4 +1,4 @@
-extends VBoxContainer
+extends MarginContainer
 # Root of pantry_tab.tscn.
 # Unique-name nodes: %PantryList (ItemList), %NameEdit (LineEdit), %QtyBox (SpinBox),
 # %SaveButton (Button), %RemoveButton (Button)
