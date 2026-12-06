@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://xu2ot26asj3"]
 
 [ext_resource type="Script" uid="uid://4uo28tw7josn" path="res://scripts/Tabs.gd" id="1"]
-[ext_resource type="Texture2D" uid="uid://b212vr1okoukm" path="res://assets/UI books & more copy.png" id="1_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://b212vr1okoukm" path="res://assets/BookImg.png" id="1_1bvp3"]
 [ext_resource type="Script" uid="uid://dj8jfnt8tbxp3" path="res://main.gd" id="1_272bh"]
 [ext_resource type="PackedScene" uid="uid://dq2f75k3p1ey4" path="res://recipes_tab.tscn" id="2_0xm2m"]
-[ext_resource type="Texture2D" uid="uid://derp3asmteatc" path="res://assets/UI books & more copy (2).png" id="2_7mycd"]
-[ext_resource type="Texture2D" uid="uid://3vd0j25c6b4i" path="res://assets/UI books & more copy (1).png" id="3_272bh"]
+[ext_resource type="Texture2D" uid="uid://derp3asmteatc" path="res://assets/unSelectedTab.png" id="2_7mycd"]
+[ext_resource type="Texture2D" uid="uid://3vd0j25c6b4i" path="res://assets/selectedTab.png" id="3_272bh"]
 [ext_resource type="PackedScene" uid="uid://ddrd5uiertdfj" path="res://pantry_tab.tscn" id="3_h2yge"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ujk5d"]
