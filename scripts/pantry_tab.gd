@@ -9,7 +9,7 @@ extends MarginContainer
 @onready var save_button: Button = %SaveButton
 @onready var remove_button: Button = %RemoveButton
 
-
+## Button functions initialized 
 func _ready() -> void:
 	KitchenData.changed.connect(_refresh)
 	save_button.pressed.connect(_on_save)
@@ -17,7 +17,8 @@ func _ready() -> void:
 	pantry_list.item_selected.connect(_on_pick)
 	_refresh()
 
-
+## Adds the ingredient to the pantry, or updates its quantity if it already exists
+## The name is lowercased so it matches recipe ingredients. Clears the fields afterward.
 func _on_save() -> void:
 	var n := name_edit.text.strip_edges().to_lower()
 	if n == "":
@@ -27,7 +28,7 @@ func _on_save() -> void:
 	name_edit.clear()
 	qty_box.value = 0
 
-
+# If ingredient is selected and remove is clicked, removes the pantry item
 func _on_remove() -> void:
 	var sel := pantry_list.get_selected_items()
 	if sel.is_empty():

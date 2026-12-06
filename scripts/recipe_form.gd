@@ -8,13 +8,13 @@ extends VBoxContainer
 @onready var steps_edit: TextEdit = %StepsEdit
 @onready var save_button: Button = %SaveButton
 
-
+## placeholder text and sets save_button to call upon function _on_save
 func _ready() -> void:
 	ingredients_edit.placeholder_text = "One per line: name, qty\neggs, 2\nflour, 200"
 	save_button.pressed.connect(_on_save)
 
 
-# Called by recipes_tab when the importer finds a recipe.
+## Called by recipes_tab when the importer finds a recipe.
 func fill(recipe: Dictionary, source: String) -> void:
 	name_edit.text = recipe.name
 	var lines: Array = []
@@ -23,7 +23,8 @@ func fill(recipe: Dictionary, source: String) -> void:
 	ingredients_edit.text = "\n".join(lines)
 	steps_edit.text = recipe.steps + "\n\nSource: " + source
 
-
+## Saves the form as a new recipe, then clears the fields.
+## Ingredients are read one per line as "name, qty"; a missing qty defaults to 1.
 func _on_save() -> void:
 	var n := name_edit.text.strip_edges()
 	if n == "":

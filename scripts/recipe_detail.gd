@@ -15,7 +15,8 @@ func _ready() -> void:
 	cook_button.pressed.connect(func(): cook_pressed.emit())
 	delete_button.pressed.connect(func(): delete_pressed.emit())
 
-
+## Shows recipe and tells you wether or not you could make it
+## If not, text will show what ingredients are missing
 func show_recipe(r: Dictionary) -> void:
 	var t := "[b]%s[/b]\n" % _esc(r.name)
 	for ing in r.ingredients:

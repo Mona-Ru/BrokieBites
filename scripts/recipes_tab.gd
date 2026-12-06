@@ -10,7 +10,7 @@ extends MarginContainer
 var selected := -1
 
 
-
+## Setting up button functions
 func _ready() -> void:
 	KitchenData.changed.connect(_refresh)
 	importer.recipe_imported.connect(form.fill)
@@ -20,7 +20,8 @@ func _ready() -> void:
 	detail.delete_pressed.connect(_on_delete)
 	_refresh()
 
-
+## Rebuilds the recipe list from KitchenData (✔ = can make now, ✖ = missing ingredients),
+## then restores the selection and detail panel, or shows a prompt if nothing is selected.
 func _refresh() -> void:
 	recipe_list.clear()
 	for r in KitchenData.recipes:

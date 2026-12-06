@@ -1,6 +1,6 @@
 class_name KitchenTheme
 extends RefCounted
-# Warm paper-style theme. Use: theme = KitchenTheme.make()
+# Theme colors for the project.
 
 const INK := Color("#3b2f2f")
 const HINT := Color("#954535")
