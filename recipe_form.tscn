@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dh8kapwk7bd2x"]
 
-[ext_resource type="Script" uid="uid://dpxjhyckqm26h" path="res://recipe_form.gd" id="1_gjcky"]
+[ext_resource type="Script" uid="uid://dpxjhyckqm26h" path="res://scripts/recipe_form.gd" id="1_gjcky"]
 
 [node name="RecipeForm" type="VBoxContainer" unique_id=1767637258]
 offset_right = 40.0

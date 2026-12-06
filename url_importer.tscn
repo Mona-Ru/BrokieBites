@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b8mjpiyg8gr10"]
 
-[ext_resource type="Script" uid="uid://dwqhiab3myeaf" path="res://url_importer.gd" id="1_8v7f0"]
+[ext_resource type="Script" uid="uid://dwqhiab3myeaf" path="res://scripts/url_importer.gd" id="1_8v7f0"]
 
 [node name="UrlImporter" type="HBoxContainer" unique_id=1812585460]
 offset_right = 1153.0
